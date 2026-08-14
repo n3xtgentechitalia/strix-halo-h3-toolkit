@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 n3xtgentechitalia
+Copyright (c) 2026 Alessio Giustini
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+This license covers the scripts, workflow templates, and documentation in
+this repository only. It does NOT cover:
+- Third-party container images referenced (e.g. rocm/pytorch,
+  kyuz0/amd-strix-halo-comfyui), each under their own licenses.
+- MiniMax H3 model weights and the Turbo LoRA, distributed separately by
+  Comfy-Org / MiniMax and larryvrh under their own respective licenses -
+  check their Hugging Face model cards before commercial use.
